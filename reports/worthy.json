@@ -1,0 +1,50 @@
+{
+  "site": "https://kolam.tukang.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/about/",
+      "score": 86
+    },
+    {
+      "url": "/contact-us/",
+      "score": 82
+    },
+    {
+      "url": "/kolam-apartemen/",
+      "score": 86
+    },
+    {
+      "url": "/kolam-atletik/",
+      "score": 86
+    },
+    {
+      "url": "/kolam-hotel/",
+      "score": 86
+    },
+    {
+      "url": "/kolam-rumah/",
+      "score": 86
+    },
+    {
+      "url": "/kolam-villa/",
+      "score": 86
+    },
+    {
+      "url": "/kolam-waterpark/",
+      "score": 86
+    },
+    {
+      "url": "/kompenen/",
+      "score": 86
+    },
+    {
+      "url": "/perawatan/",
+      "score": 86
+    },
+    {
+      "url": "/renovasi/",
+      "score": 86
+    }
+  ]
+}
